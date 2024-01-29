@@ -21,5 +21,5 @@ For more information, see [[Usage]].
 
 ## What Chest Tracker Isn't
 
-- A cheat: It only remembers chests you've opened before, it doesn't help you locate chests.
+- A cheat: It only remembers chests you've opened before, it doesn't help you locate chests. You can equate the mod to having a really good memory.
 - 100% accurate: As this mod is client-sided, there may be cases where the chests you've remembered are modified or removed while your client can't see them. Chest Tracker does have some integrity checks to mitigate this; for more information see your memory bank's settings.
