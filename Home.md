@@ -1,17 +1,25 @@
-(2023/07/16) this wiki is being written with regards to the rewrite, which isn't currently out yet. stay tuned
-
 # Chest Tracker
 
-A mod for remembering items on the client.
+A **client-sided** storage tracking tool, remembering where you've put items and giving you an [AE2](https://modrinth.com/mod/ae2)-like interface to search them.
 
-## Texturing
+![An example of the main GUI, showing a list of remembered items.](https://i.imgur.com/54qKo0w.png)
 
-All texturing for the mod is done with `assets/chesttracker/textures/gui/main_gui.png`.
+## Usage
 
-Any textures overlaid with a grid are **nine-patched** - this means they can be resized easy enough by stretching middle textures. This has the downside of not allowing any large textures overlaid, but should be good for e.g. dark mode.
+Press `[Y]` on an item in your inventory to search for it in chests you've previously seen.
 
-Title colour is set using that 1 pixel.
+Press the in-GUI button or ``[`] (grave)`` to open the main Chest Tracker GUI. Click on an item in the GUI to search for that item.
 
-## Translations
+For more information, see [[Usage]].
 
-Not public yet since the mod is still being rewritten.
+## Features
+
+- Client-side memory of items you've seen in containers, including ender chests.
+- User profile support.
+- Support for other client-sided QOL mods: such as JEI/REI/EMI, Jade, WTHIT, Shulker Box Tooltip
+- Specific support for Hypixel Skyblock and SMPs
+
+## What Chest Tracker Isn't
+
+- A cheat: It only remembers chests you've opened before, it doesn't help you locate chests.
+- 100% accurate: As this mod is client-sided, there may be cases where the chests you've remembered are modified or removed while your client can't see them. Chest Tracker does have some integrity checks to mitigate this; for more information see your memory bank's settings.
