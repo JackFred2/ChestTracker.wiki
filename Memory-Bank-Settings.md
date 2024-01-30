@@ -205,3 +205,14 @@ The maximum distance of memories that will be searched for when looking for an i
 Options: [4, ∞) blocks
 
 Default: 256 blocks
+
+### Stack Merge Mode
+
+By default, the item list merges all identical stacks into one with an oversized count. This helps improve readability of the menu, but this setting can be used to change it.
+
+Options:
+ - Merge All: Merge all matching stacks into one with a large count.
+ - Within Container: Merge all matching stacks within each container, but keep stacks from different containers separated.
+ - Never Merge: Don't merge stacks.
+
+Default: Merge All
