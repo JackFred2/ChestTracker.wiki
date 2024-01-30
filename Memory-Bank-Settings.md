@@ -58,7 +58,7 @@ Deletes the given memory bank, and returns to the previous screen. **This is irr
 
 Allows you to delete, reorder, and change the icon of this memory bank's memory keys.
 
-![image](https://github.com/JackFred2/ChestTracker/assets/8350692/1da08ff5-1f8d-42a4-9516-dc0ca2894cec)
+![image](https://github.com/JackFred2/ChestTracker/assets/8350692/5ab31800-4065-46da-ac45-b2f7c220cce2)
 
 #### 1. Reorder Handle
 
