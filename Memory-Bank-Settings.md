@@ -86,36 +86,122 @@ Returns to the Memory Bank Settings screen. Changes to memory keys are saved wit
 
 # Settings
 
+This section goes over each category's settings, first going left-to-right then top-down order.
+
 ## Filtering
+
+Settings related to filtering what containers get saved.
 
 ### Only Named
 
+Whether Chest Tracker should only remember containers with a custom name. Custom name detection is done by checking whether the title component is translatable.
+
+Default: Off
+
 ### Container Filter
+
+Which containers Chest Tracker should remember items from.
+
+Options:
+ - All Containers
+ - Common Containers (Chests, Barrels & Shulker Boxes)
+
+Default: All Containers
 
 ### Auto-add Placed Blocks
 
+Whether items with an inventory, such as Shulker Boxes or `[Ctrl]`-clicked chests in creative, should automatically be added as a memory.
+
+Options:
+ - Yes (everything with an inventory)
+ - Shulker Boxes (only auto-add Shulker Boxes)
+ - No (don't add memories from placed blocks
+
+Default: Shulker Boxes
+
 ### Ender Chest Support
+
+Whether to track items from a player's Ender Chest.
+
+Default: On
 
 ## Integrity
 
+Settings related to keeping inventory data as up-to-date as possible.
+
 ### Preserve Named
+
+Whether to exempt containers with a custom name from being pruned by the lifetime check below.
+
+Default: On
 
 ### Lifetime Counting Method
 
+How to count time passed, for the purposes of the maximum lifetime check.
+
+Options:
+- Bank Loaded Time: How long this specific memory bank has been loaded in-game.
+- Real Time: How much time has passed in the real world.
+- World Loaded Time: How long the given world has been loaded, ***as tracked by the server***.
+
+Default: Bank Loaded Time
+
 ### Maximum Memory Lifetime
+
+How old a memory has to be before it's considered 'out of date' and forgotten by Chest Tracker. Uses the above time counting method.
+
+Options: [10 seconds, 1 week] or never expires
+
+Default: 12 hours
 
 ### Block Break Removing
 
+Whether to remove memories at a given position when a block there is broken by the player.
+
+Default: On
+
 ### Periodic Check
+
+Chest Tracker periodically checks memories that are nearby to see if they are still present in the world. This can catch cases where containers were broken while you were offline, or not by you.
+
+Default: On
 
 ## Manage
 
-### Deletion within / outside range
+Only available if the edited memory bank is loaded. Allows you to manage some memories yourself.
+
+### Range
+
+The working range, in blocks, for the two buttons below.
+
+### Deletion within range
+
+Allows you to delete all memories in the current key within `X` blocks of your player's current position. The bracketed number at the end is the number of memories that will be affected by this action.
+
+### Deletion outside range
+
+Allows you to delete all memories in the current key outside of `X` blocks of your player's current position. The bracketed number at the end is the number of memories that will be affected by this action.
 
 ### Highlight All
 
+Closes the settings GUI and displays the location **all** memories in the current memory key. **This does not save changes to your settings**.
+
 ## Search
+
+Handles the item list and it's displayed items.
 
 ### Item List Range
 
+The maximum distance of memories in the currently memory key that will be displayed in the item list. Does not affect the searching range.
+
+Options: [4, ∞) blocks
+
+Default: 256 blocks
+
 ### Search Range
+
+The maximum distance of memories that will be searched for when looking for an item. Does not affect the item list range.
+
+Options: [4, ∞) blocks
+
+Default: 256 blocks
