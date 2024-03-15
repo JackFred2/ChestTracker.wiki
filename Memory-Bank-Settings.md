@@ -88,6 +88,27 @@ Returns to the Memory Bank Settings screen. Changes to memory keys are saved wit
 
 This section goes over each category's settings, first going left-to-right then top-down order.
 
+## Compatibility
+
+Settings to help make Chest Tracker more compatible with certain servers, for example with resource packs.
+
+### Name Filtering Mode
+
+Some servers provide a custom resource pack that modifies the default font file, resulting in Chest Tracker rendering unwanted textures for container names:
+
+![A cluttered screen of UI displayed in-world.](https://github.com/JackFred2/ChestTracker/assets/8350692/104f7ba4-cde7-49d7-b1da-4eb27600b500)
+
+This setting allows you to filter certain groups of characters out of names.
+
+Options:
+ - None (No filtering)
+ - ASCII only (Only allow ASCII characters in container names)
+ - Basic Unicode (Only allow characters up to `\u33FF`, which supports most scripts except for Chinese, Korean and Japanese).
+
+### Display Container Names
+
+Whether Chest Tracker should display container names at all.
+
 ## Filtering
 
 Settings related to filtering what containers get saved.
