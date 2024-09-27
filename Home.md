@@ -1,3 +1,5 @@
+# [Updated documentation is available at https://docs.jackf.red/chest-tracker](https://docs.jackf.red/chest-tracker)
+
 # Chest Tracker
 
 A **client-sided** storage tracking tool, remembering where you've put items and giving you an [AE2](https://modrinth.com/mod/ae2)-like interface to search them.
